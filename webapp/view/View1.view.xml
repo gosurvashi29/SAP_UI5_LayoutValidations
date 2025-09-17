@@ -1,0 +1,55 @@
+<mvc:View controllerName="layoutsvalidations.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="I am View1">
+    <content>
+<ObjectHeader title="Rahul" number="2500000" numberUnit="INR" backgroundDesign="Solid">
+<attributes>
+<ObjectAttribute title="Employee Id" text="10001"></ObjectAttribute>
+<ObjectAttribute title="Designation" text="Team Lead"></ObjectAttribute>
+</attributes>
+<statuses>
+<ObjectStatus text="PERMANENT" state="Success" ></ObjectStatus>
+</statuses>
+</ObjectHeader>
+<ObjectHeader title="Arman" number="1000000" numberUnit="INR" backgroundDesign="Solid">
+<attributes>
+<ObjectAttribute title="Employee Id" text="10002"></ObjectAttribute>
+<ObjectAttribute title="Designation" text="Developer"></ObjectAttribute>
+</attributes>
+<statuses>
+<ObjectStatus text="CONTRACTUAL" state="Error" ></ObjectStatus>
+</statuses>
+</ObjectHeader>
+
+<IconTabBar >
+<items>
+<IconTabFilter icon="sap-icon://information">
+<Text text="I am Information Tab"></Text>
+</IconTabFilter>
+<IconTabFilter icon="sap-icon://notes">
+<Text text="I am Notes Tab"></Text>
+</IconTabFilter>
+</items>
+</IconTabBar>
+
+    <HBox id="vbox">
+    <Button id="b1" text="Button1"></Button>
+    <Button id="b2" text="Button2"></Button>
+    </HBox>
+    <VBox id="vbox2">
+    <Button id="b3" text="Button1"></Button>
+    <Button id="b4" text="Button2"></Button>
+    </VBox>
+     <FlexBox id="vbox3" justifyContent="End">
+    <Button  text="Go" type="Accept"></Button>
+    <Button text="Reset" type="Reject" class="sapUiTinyMarginBegin"></Button>
+    </FlexBox>
+     <FlexBox  justifyContent="Center" height="100%">
+    <Button  text="Go" type="Accept"></Button>
+    <Button text="Reset" type="Reject" class="sapUiTinyMarginBegin"></Button>
+    </FlexBox>
+    </content>
+    
+    </Page>
+</mvc:View>
